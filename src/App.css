@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #8f002d;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+.container {
+  width: 780px; /* pehle 1100 tha */
+  background: #f4ead9;
+  padding: 28px;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  font-size: 34px; /* pehle 60 */
+  color: #83002a;
+  margin-bottom: 24px;
+}
+
+.input-row {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.input-row input {
+  height: 62px; /* pehle 80 */
+  padding: 16px;
+  font-size: 18px;
+  border: 2px solid #83002a;
+  border-radius: 8px;
+  width: 548px;
+}
+
+.input-row input::placeholder {
+  color: #b17a7a;
+}
+
+.add-btn {
+  width: 160px;
+  border: none;
+  background: #83002a;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 10px;
+  border-bottom: 1px solid #e4d7c7;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex: 1;
+}
+.left input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  accent-color: #83002a;
+  flex-shrink: 0;
+}
+
+/* .left input {
+  width: 28px;
+  height: 28px;
+  accent-color: #83002a;
+} */
+
+.task-text {
+  font-size: 18px;
+  color: #83002a;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.edit-btn {
+  width: 130px;
+  height: 60px;
+  background: transparent;
+  border: 2px solid #83002a;
+  color: #83002a;
+  font-size: 22px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  width: 140px;
+  height: 60px;
+  border: none;
+  background: #83002a;
+  color: white;
+  font-size: 22px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.edit-input {
+  width: 320px;
+
+  height: 42px;
+
+  padding: 10px 14px;
+
+  font-size: 18px;
+
+  border: 2px solid #83002a;
+
+  border-radius: 8px;
+
+  background: #f4ead9;
+
+  color: #83002a;
+
+  outline: none;
+
+  display: block;
+}
+.edit-input::placeholder {
+  color: #83002a;
+}
