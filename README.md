@@ -18,3 +18,4 @@ npm run dev
 - Edit Task
 - Delete Task
 - Mark Completed
+- Created Header Component
