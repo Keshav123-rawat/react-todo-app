@@ -20,3 +20,4 @@ npm run dev
 - Mark Completed
 - Created Header Component
   Implemented Add Edit Delete Features
+  Updated project documentation
